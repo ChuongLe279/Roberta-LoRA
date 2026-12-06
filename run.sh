@@ -1,0 +1,1 @@
+# Chạy tất cả file
