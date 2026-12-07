@@ -1,0 +1,12 @@
+# Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs (checkpoints, adapters, logs)
+outputs/
+*.zip
